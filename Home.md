@@ -1,0 +1,2 @@
+# Welcome to the timezone bot wiki!
+Here you will find the instructions on selfhosting the bot. Please be aware that there will be limited/no support for self-hosting and apart from this wiki, you should figure out most stuff yourself. If you do not have experience with self hosting, we recommend using the public bot, that you can invite here: https://discord.com/api/oauth2/authorize?client_id=437598259330940939&permissions=68672&scope=bot
